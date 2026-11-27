@@ -10,7 +10,7 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://d2l.arizona.edu/*", "*://*.brightspace.com/*"],
+      "matches": ["*://d2l.arizona.edu/*", "*://shibboleth.arizona.edu/*", "*://*.brightspace.com/*"],
       "css": ["dark.css"],
       "js": ["content.js"],
       "all_frames": true,
