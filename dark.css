@@ -1,0 +1,20 @@
+html {
+  filter: invert(0.91) hue-rotate(180deg);
+  background: #0d0d0d !important;  
+}
+
+body {
+  background: #fff;  
+}
+
+img, video, [style*="background-image"] {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+iframe {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+d2l-profile-image-base {
+  filter: invert(1) hue-rotate(180deg);
+}

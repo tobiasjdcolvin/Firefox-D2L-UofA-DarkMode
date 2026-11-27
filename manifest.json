@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "D2L Dark Mode",
+  "version": "1.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "d2l-dark@tobiasjdcolvin",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://d2l.arizona.edu/*", "*://*.brightspace.com/*"],
+      "css": ["dark.css"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ]
+}
